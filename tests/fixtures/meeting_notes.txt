@@ -1,0 +1,23 @@
+Product Team Weekly Sync - September 12, 2025
+Attendees: Maria (PM), Jake (Eng Lead), Priya (Design), Tom (QA), Lisa (Data)
+
+Discussion Topics:
+
+1. Mobile App Redesign
+Maria presented the updated timeline. The team agreed to push the launch from October 1st to October 15th due to unresolved accessibility issues. Priya will complete the updated mockups for the settings screen by Friday.
+
+2. API Rate Limiting
+Jake raised concerns about the current rate limiting implementation causing issues for enterprise customers. Decision: Increase the default rate limit from 100 to 500 requests per minute for enterprise tier accounts. Jake will implement the change and deploy by next Wednesday.
+
+3. Data Pipeline Migration
+Lisa reported that the migration to the new analytics pipeline is 70% complete. Two critical dashboards still need to be reconnected. Decision: Prioritize the revenue dashboard migration this week. Lisa will coordinate with Jake on the API endpoints needed.
+
+4. Release Process
+Tom proposed adding automated regression tests to the CI pipeline before each release. Decision: Approved. Tom will set up the initial test suite covering the top 20 user flows by end of month. The team agreed this should block releases if any tests fail.
+
+Action Items:
+- Priya: Updated settings screen mockups by Friday Sept 15
+- Jake: Deploy enterprise rate limit increase by Wednesday Sept 18
+- Lisa: Complete revenue dashboard migration this week
+- Tom: Automated regression test suite by September 30
+- Maria: Send revised launch timeline to stakeholders by Monday Sept 15
